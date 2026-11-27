@@ -3178,6 +3178,313 @@
       }
     ]
   },
+  "The Statue of Mr Can Do": {
+    "Type": "Slow",
+    "Image": "rbxassetid://139644542446983",
+    "Rarity": "Uncommon",
+    "PlacePrice": 200,
+    "Max": 2,
+    "Passive": {
+      "Name": "Slow",
+      "Description": "Slows enemies"
+    },
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Offset": -0.5,
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 20,
+        "Damage": 0,
+        "Cooldown": 0.1,
+        "Slow": 0.9,
+        "SlowTime": 1
+      },
+      {
+        "Price": 400,
+        "Range": 22,
+        "Damage": 0,
+        "Cooldown": 0.1,
+        "Slow": 0.85,
+        "SlowTime": 1
+      },
+      {
+        "Price": 600,
+        "Range": 24,
+        "Damage": 0,
+        "Cooldown": 0.1,
+        "Slow": 0.8,
+        "SlowTime": 1
+      },
+      {
+        "Price": 800,
+        "Range": 26,
+        "Damage": 0,
+        "Cooldown": 0.1,
+        "Slow": 0.75,
+        "SlowTime": 1
+      }
+    ]
+  },
+  "Summer Purple Guy": {
+    "Type": "Pierce + Slow",
+    "Image": "rbxassetid://99940594918715",
+    "Rarity": "Secret",
+    "PlacePrice": 600,
+    "Max": 6,
+    "Passive": {
+      "Name": "Slow",
+      "Description": "Slows enemies"
+    },
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Offset": -0.5,
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 30,
+        "Damage": 125,
+        "Cooldown": 1.2,
+        "Slow": 0.9,
+        "SlowTime": 1
+      },
+      {
+        "Price": 700,
+        "Range": 31,
+        "Damage": 150,
+        "Cooldown": 1,
+        "Slow": 0.85,
+        "SlowTime": 1
+      },
+      {
+        "Price": 800,
+        "Range": 32,
+        "Damage": 175,
+        "Cooldown": 0.7,
+        "Slow": 0.75,
+        "SlowTime": 1
+      },
+      {
+        "Price": 1000,
+        "Range": 33,
+        "Damage": 200,
+        "Cooldown": 0.55,
+        "Slow": 0.6,
+        "SlowTime": 1
+      }
+    ]
+  },
+  "The Summer Nightmare": {
+    "Type": "Pierce + Slow",
+    "Image": "rbxassetid://74143515254803",
+    "Rarity": "Nightmare",
+    "PlacePrice": 22222,
+    "Max": 1,
+    "Passive": {
+      "Name": "Slow",
+      "Description": "Slows enemies"
+    },
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Offset": -0.5,
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 50,
+        "Damage": 20000,
+        "Cooldown": 2,
+        "Slow": 0.8,
+        "SlowTime": 1
+      },
+      {
+        "Price": 33333,
+        "Range": 60,
+        "Damage": 30000,
+        "Cooldown": 1.8,
+        "Slow": 0.7,
+        "SlowTime": 1
+      },
+      {
+        "Price": 44444,
+        "Range": 70,
+        "Damage": 40000,
+        "Cooldown": 1.6,
+        "Slow": 0.6,
+        "SlowTime": 1
+      },
+      {
+        "Price": 55555,
+        "Range": 80,
+        "Damage": 50000,
+        "Cooldown": 1.5,
+        "Slow": 0.55,
+        "SlowTime": 1
+      }
+    ]
+  },
+  "Titan Sand-Water Freddy": {
+    "Type": "Pierce + Slow",
+    "Image": "rbxassetid://101191060392522",
+    "Rarity": "Nightmare",
+    "PlacePrice": 25000,
+    "Max": 2,
+    "Passive": {
+      "Name": "Slow",
+      "Description": "Slows enemies"
+    },
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Offset": -0.5,
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 25,
+        "Damage": 1000,
+        "Cooldown": 0.5,
+        "Slow": 0.8,
+        "SlowTime": 1
+      },
+      {
+        "Price": 30000,
+        "Range": 30,
+        "Damage": 1500,
+        "Cooldown": 0.5,
+        "Slow": 0.7,
+        "SlowTime": 1
+      },
+      {
+        "Price": 40000,
+        "Range": 35,
+        "Damage": 1750,
+        "Cooldown": 0.5,
+        "Slow": 0.6,
+        "SlowTime": 1
+      },
+      {
+        "Price": 50000,
+        "Range": 40,
+        "Damage": 2000,
+        "Cooldown": 0.4,
+        "Slow": 0.6,
+        "SlowTime": 1
+      }
+    ]
+  },
+  "Sand Scott": {
+    "Type": "Splash Stun",
+    "Image": "rbxassetid://98142037769025",
+    "Rarity": "Secret",
+    "PlacePrice": 5000,
+    "Max": 1,
+    "Passive": {
+      "Name": "Stun",
+      "Description": "Stun enemies"
+    },
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Offset": -0.5,
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 20,
+        "Damage": 800,
+        "Cooldown": 2,
+        "Slow": 0.01,
+        "SlowTime": 1
+      },
+      {
+        "Price": 7500,
+        "Range": 23,
+        "Damage": 1000,
+        "Cooldown": 1.7,
+        "Slow": 0.01,
+        "SlowTime": 1
+      },
+      {
+        "Price": 10000,
+        "Range": 27,
+        "Damage": 1750,
+        "Cooldown": 1.6,
+        "Slow": 0.01,
+        "SlowTime": 1
+      },
+      {
+        "Price": 15000,
+        "Range": 32,
+        "Damage": 2250,
+        "Cooldown": 1.55,
+        "Slow": 0.01,
+        "SlowTime": 1
+      }
+    ]
+  },
+  "Dark Sandbear": {
+    "Type": "Pierce Slow",
+    "Image": "rbxassetid://129654543706103",
+    "Rarity": "Secret",
+    "PlacePrice": 500,
+    "Max": 2,
+    "Passive": {
+      "Name": "Slow",
+      "Description": "Slow enemies"
+    },
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Offset": -0.5,
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 20,
+        "Damage": 220,
+        "Cooldown": 0.7,
+        "Slow": 0.8,
+        "SlowTime": 1
+      },
+      {
+        "Price": 700,
+        "Range": 23,
+        "Damage": 240,
+        "Cooldown": 0.7,
+        "Slow": 0.8,
+        "SlowTime": 1
+      },
+      {
+        "Price": 900,
+        "Range": 26,
+        "Damage": 260,
+        "Cooldown": 0.7,
+        "Slow": 0.8,
+        "SlowTime": 1
+      },
+      {
+        "Price": 1200,
+        "Range": 30,
+        "Damage": 300,
+        "Cooldown": 0.65,
+        "Slow": 0.8,
+        "SlowTime": 1
+      }
+    ]
+  },
+
   "Turkey Chica": {
     "Type": "Pierce + Slow",
     "Image": "rbxassetid://72426253902409",
@@ -4400,11 +4707,11 @@
       }
     ]
   },
-  "Scott": {
+  "The Statue of Great Escape Freddy": {
     "Type": "AOE",
     "Image": "rbxassetid://18864498819",
-    "Rarity": "Secret",
-    "PlacePrice": 7500,
+    "Rarity": "Mythic",
+    "PlacePrice": 8000,
     "Offset": 1.25,
     "Max": 1,
     "hitboxOffset": {
@@ -4415,39 +4722,207 @@
     "Upgrades": [
       {
         "Price": 0,
-        "Range": 25,
-        "Damage": 2000,
-        "Cooldown": 4.5
+        "Range": 40,
+        "Damage": 50,
+        "Cooldown": 0.5
       },
       {
         "Price": 10000,
-        "Range": 28,
-        "Damage": 2300,
+        "Range": 45,
+        "Damage": 60,
+        "Cooldown": 0.5
+      },
+      {
+        "Price": 12000,
+        "Range": 50,
+        "Damage": 80,
+        "Cooldown": 0.5
+      },
+      {
+        "Price": 14000,
+        "Range": 60,
+        "Damage": 100,
+        "Cooldown": 0.5
+      },
+      {
+        "Price": 16000,
+        "Range": 70,
+        "Damage": 120,
+        "Cooldown": 0.5
+      },
+      {
+        "Price": 18000,
+        "Range": 80,
+        "Damage": 150,
+        "Cooldown": 0.5
+      }
+    ]
+  },
+    "Cool Guy": {
+        "Type": "AOE",
+        "Image": "rbxassetid://140387480264697",
+        "Rarity": "Secret",
+        "PlacePrice": 3500,
+        "Offset": 0,
+        "Max": 4,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 100,
+                "Damage": 500,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 5000,
+                "Range": 100,
+                "Damage": 550,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 7500,
+                "Range": 100,
+                "Damage": 600,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 10000,
+                "Range": 100,
+                "Damage": 650,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 12500,
+                "Range": 100,
+                "Damage": 700,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 15000,
+                "Range": 100,
+                "Damage": 750,
+                "Cooldown": 0.1
+            }
+        ]
+    },
+  "Grass Statue of Bonnie Turret": {
+    "Type": "Continius",
+    "Image": "rbxassetid://87961916493904",
+    "Rarity": "Rare",
+    "PlacePrice": 999,
+    "Max": 8,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 10,
+        "Damage": 5,
+        "Cooldown": 0.1
+      },
+      {
+        "Price": 1200,
+        "Range": 12,
+        "Damage": 6,
+        "Cooldown": 0.1
+      },
+      {
+        "Price": 1400,
+        "Range": 14,
+        "Damage": 7,
+        "Cooldown": 0.1
+      },
+      {
+        "Price": 1650,
+        "Range": 15,
+        "Damage": 8,
+        "Cooldown": 0.1
+      }
+    ]
+  },
+  "Sand monster Plushtrap": {
+    "Type": "Single",
+    "Image": "rbxassetid://91392960582644",
+    "Rarity": "Epic",
+    "PlacePrice": 2000,
+    "Max": 3,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 15,
+        "Damage": 200,
         "Cooldown": 4
       },
       {
-        "Price": 15000,
-        "Range": 31,
-        "Damage": 2500,
+        "Price": 1200,
+        "Range": 18,
+        "Damage": 250,
+        "Cooldown": 3.8
+      },
+      {
+        "Price": 1400,
+        "Range": 23,
+        "Damage": 300,
+        "Cooldown": 3.6
+      },
+      {
+        "Price": 1650,
+        "Range": 25,
+        "Damage": 350,
         "Cooldown": 3.5
+      }
+    ]
+  },
+  "Statue of Freddy Turret": {
+    "Type": "Continius",
+    "Image": "rbxassetid://89836980441749",
+    "Rarity": "Rare",
+    "PlacePrice": 999,
+    "Max": 8,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 10,
+        "Damage": 5,
+        "Cooldown": 0.1
       },
       {
-        "Price": 20000,
-        "Range": 34,
-        "Damage": 2800,
-        "Cooldown": 3
+        "Price": 1200,
+        "Range": 12,
+        "Damage": 6,
+        "Cooldown": 0.1
       },
       {
-        "Price": 25000,
-        "Range": 37,
-        "Damage": 4400,
-        "Cooldown": 2.5
+        "Price": 1400,
+        "Range": 14,
+        "Damage": 7,
+        "Cooldown": 0.1
       },
       {
-        "Price": 30000,
-        "Range": 37,
-        "Damage": 5000,
-        "Cooldown": 2.5
+        "Price": 1650,
+        "Range": 15,
+        "Damage": 8,
+        "Cooldown": 0.1
       }
     ]
   },
