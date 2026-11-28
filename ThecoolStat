@@ -4709,7 +4709,7 @@
   },
   "The Statue of Great Escape Freddy": {
     "Type": "AOE",
-    "Image": "rbxassetid://18864498819",
+    "Image": "rbxassetid://129714970635422",
     "Rarity": "Mythic",
     "PlacePrice": 8000,
     "Offset": 1.25,
@@ -4861,7 +4861,7 @@
         ]
     },
     "Grass Kronos": {
-        "Type": "AOE",
+        "Type": "Nuke",
         "Image": "rbxassetid://75714336733833",
         "Rarity": "Secret",
         "PlacePrice": 800,
