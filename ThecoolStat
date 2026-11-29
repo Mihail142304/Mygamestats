@@ -3825,7 +3825,7 @@
 {
   "Loser Mr Can Do": {
     "Type": "Nothing",
-    "Image": "rbxassetid://",
+    "Image": "rbxassetid://1",
     "Rarity": "Uncommon",
     "PlacePrice": 2,
     "Max": 67,
@@ -3864,7 +3864,7 @@
   },
   "Ghost-Sand-Water Puppet": {
     "Type": "Splash",
-    "Image": "rbxassetid://",
+    "Image": "rbxassetid://1",
     "Rarity": "Nightmare",
     "PlacePrice": 20000,
     "Offset": 0.7,
@@ -3903,7 +3903,7 @@
   },
   "Winner Scott": {
     "Type": "Splash",
-    "Image": "rbxassetid://",
+    "Image": "rbxassetid://1",
     "Rarity": "Nightmare",
     "PlacePrice": 44444,
     "Offset": 0.7,
