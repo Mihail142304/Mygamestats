@@ -3484,7 +3484,6 @@
       }
     ]
   },
-
   "Turkey Chica": {
     "Type": "Pierce + Slow",
     "Image": "rbxassetid://72426253902409",
@@ -3825,7 +3824,7 @@
 {
   "Loser Mr Can Do": {
     "Type": "Nothing",
-    "Image": "rbxassetid://1",
+    "Image": "rbxassetid://16620053009",
     "Rarity": "Uncommon",
     "PlacePrice": 2,
     "Max": 67,
@@ -3864,7 +3863,7 @@
   },
   "Ghost-Sand-Water Puppet": {
     "Type": "Splash",
-    "Image": "rbxassetid://1",
+    "Image": "rbxassetid://16620053009",
     "Rarity": "Nightmare",
     "PlacePrice": 20000,
     "Offset": 0.7,
@@ -3903,7 +3902,7 @@
   },
   "Winner Scott": {
     "Type": "Splash",
-    "Image": "rbxassetid://1",
+    "Image": "rbxassetid://16620053009",
     "Rarity": "Nightmare",
     "PlacePrice": 44444,
     "Offset": 0.7,
