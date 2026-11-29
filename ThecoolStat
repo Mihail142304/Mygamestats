@@ -3822,6 +3822,124 @@
             }
         ]
     },
+{
+  "Loser Mr Can Do": {
+    "Type": "Nothing",
+    "Image": "rbxassetid://",
+    "Rarity": "Uncommon",
+    "PlacePrice": 2,
+    "Max": 67,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 1,
+        "Damage": 0,
+        "Cooldown": 1.01
+      },
+      {
+        "Price": 500,
+        "Range": 1,
+        "Damage": 0,
+        "Cooldown": 1
+      },
+      {
+        "Price": 750,
+        "Range": 1,
+        "Damage": 0,
+        "Cooldown": 1
+      },
+      {
+        "Price": 1250,
+        "Range": 1,
+        "Damage": 0,
+        "Cooldown": 0.75
+      }
+    ]
+  },
+  "Ghost-Sand-Water Puppet": {
+    "Type": "Splash",
+    "Image": "rbxassetid://",
+    "Rarity": "Nightmare",
+    "PlacePrice": 20000,
+    "Offset": 0.7,
+    "Max": 2,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 40,
+        "Damage": 2000,
+        "Cooldown": 4
+      },
+      {
+        "Price": 25000,
+        "Range": 50,
+        "Damage": 3000,
+        "Cooldown": 3.7
+      },
+      {
+        "Price": 30000,
+        "Range": 60,
+        "Damage": 4000,
+        "Cooldown": 3.3
+      },
+      {
+        "Price": 40000,
+        "Range": 70,
+        "Damage": 5000,
+        "Cooldown": 3
+      }
+    ]
+  },
+  "Winner Scott": {
+    "Type": "Splash",
+    "Image": "rbxassetid://",
+    "Rarity": "Nightmare",
+    "PlacePrice": 44444,
+    "Offset": 0.7,
+    "Max": 2,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 20,
+        "Damage": 2000,
+        "Cooldown": 5
+      },
+      {
+        "Price": 55555,
+        "Range": 25,
+        "Damage": 3000,
+        "Cooldown": 4.5
+      },
+      {
+        "Price": 66666,
+        "Range": 30,
+        "Damage": 4000,
+        "Cooldown": 4
+      },
+      {
+        "Price": 77777,
+        "Range": 35,
+        "Damage": 5000,
+        "Cooldown": 3.5
+      }
+    ]
+  },
   "Fredbear": {
     "Type": "Support",
     "Image": "rbxassetid://18977659349",
