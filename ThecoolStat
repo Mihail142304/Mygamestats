@@ -75,6 +75,7 @@
         "Cooldown": 1.5
       }
     ]
+  },
   "Blighted Endo Freddy": {
     "Type": "AOE",
     "Image": "rbxassetid://18151573285",
@@ -1587,7 +1588,6 @@
         "Cooldown": 1
       }
     ]
-  },
   },
   "Phantom Gold Freddy": {
     "Type": "Single",
