@@ -2348,57 +2348,81 @@
       }
     ]
   },
-  "Summer Purple Guy": {
-    "Type": "Pierce + Slow",
-    "Image": "rbxassetid://99940594918715",
-    "Rarity": "Secret",
-    "PlacePrice": 600,
-    "Max": 6,
-    "Passive": {
-      "Name": "Slow",
-      "Description": "Slows enemies"
+    "Summer Purple Guy": {
+        "Type": "Single+Spawner",
+        "Image": "rbxassetid://99940594918715",
+        "Rarity": "Secret",
+        "PlacePrice": 600,
+        "Max": 4,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 30,
+                "Damage": 320,
+                "Cooldown": 2,
+                "SummonTime": 10,
+                "Health": 2000,
+                "WalkSpeed": 10,
+                "Amount": 1,
+                "Unit": "Summer Guy",
+                "Offset": -2,
+                "SummonRange": 30,
+                "SummonDamage": 500,
+                "SummonCooldown": 0.9
+            },
+            {
+                "Price": 1200,
+                "Range": 32,
+                "Damage": 380,
+                "Cooldown": 1.5,
+                "SummonTime": 10,
+                "Health": 3000,
+                "WalkSpeed": 10,
+                "Amount": 1,
+                "Unit": "Summer Guy",
+                "Offset": 0,
+                "SummonRange": 30,
+                "SummonDamage": 750,
+                "SummonCooldown": 0.8
+            },
+            {
+                "Price": 1800,
+                "Range": 35,
+                "Damage": 440,
+                "Cooldown": 1,
+                "SummonTime": 10,
+                "Health": 4000,
+                "WalkSpeed": 10,
+                "Amount": 1,
+                "Unit": "Summer Guy",
+                "Offset": -2,
+                "SummonRange": 30,
+                "SummonDamage": 1000,
+                "SummonCooldown": 0.7
+            },
+            {
+                "Price": 2400,
+                "Range": 40,
+                "Damage": 500,
+                "Cooldown": 0.75,
+                "SummonTime": 10,
+                "Health": 5000,
+                "WalkSpeed": 10,
+                "Amount": 1,
+                "Unit": "Summer Guy",
+                "Offset": -2,
+                "SummonRange": 30,
+                "SummonDamage": 1250,
+                "SummonCooldown": 0.65
+            }
+        ]
     },
-    "hitboxOffset": {
-      "X": 0,
-      "Y": 0,
-      "Z": 0
-    },
-    "Offset": -0.5,
-    "Upgrades": [
-      {
-        "Price": 0,
-        "Range": 30,
-        "Damage": 125,
-        "Cooldown": 1.2,
-        "Slow": 0.9,
-        "SlowTime": 1
-      },
-      {
-        "Price": 700,
-        "Range": 31,
-        "Damage": 150,
-        "Cooldown": 1,
-        "Slow": 0.85,
-        "SlowTime": 1
-      },
-      {
-        "Price": 800,
-        "Range": 32,
-        "Damage": 175,
-        "Cooldown": 0.7,
-        "Slow": 0.75,
-        "SlowTime": 1
-      },
-      {
-        "Price": 1000,
-        "Range": 33,
-        "Damage": 200,
-        "Cooldown": 0.55,
-        "Slow": 0.6,
-        "SlowTime": 1
-      }
-    ]
-  },
   "The Summer Nightmare": {
     "Type": "Pierce + Slow",
     "Image": "rbxassetid://74143515254803",
