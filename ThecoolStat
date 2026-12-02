@@ -2366,7 +2366,7 @@
                 "Range": 30,
                 "Damage": 320,
                 "Cooldown": 2,
-                "SummonTime": 10,
+                "SummonTime": 20,
                 "Health": 2000,
                 "WalkSpeed": 10,
                 "Amount": 1,
@@ -2381,7 +2381,7 @@
                 "Range": 32,
                 "Damage": 380,
                 "Cooldown": 1.5,
-                "SummonTime": 10,
+                "SummonTime": 20,
                 "Health": 3000,
                 "WalkSpeed": 10,
                 "Amount": 1,
@@ -2396,7 +2396,7 @@
                 "Range": 35,
                 "Damage": 440,
                 "Cooldown": 1,
-                "SummonTime": 10,
+                "SummonTime": 20,
                 "Health": 4000,
                 "WalkSpeed": 10,
                 "Amount": 1,
@@ -2411,7 +2411,7 @@
                 "Range": 40,
                 "Damage": 500,
                 "Cooldown": 0.75,
-                "SummonTime": 10,
+                "SummonTime": 20,
                 "Health": 5000,
                 "WalkSpeed": 10,
                 "Amount": 1,
@@ -2733,32 +2733,32 @@
       {
         "Price": 0,
         "Range": 40,
-        "Damage": 2000,
-        "Cooldown": 4
+        "Damage": 20000,
+        "Cooldown": 8
       },
       {
         "Price": 25000,
         "Range": 50,
-        "Damage": 3000,
-        "Cooldown": 3.7
+        "Damage": 30000,
+        "Cooldown": 7
       },
       {
         "Price": 30000,
         "Range": 60,
-        "Damage": 4000,
-        "Cooldown": 3.3
+        "Damage": 40000,
+        "Cooldown": 6
       },
       {
         "Price": 40000,
         "Range": 70,
-        "Damage": 5000,
-        "Cooldown": 3
+        "Damage": 50000,
+        "Cooldown": 5
       }
     ]
   },
   "Winner Scott": {
     "Type": "Splash",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://98622282833257",
     "Rarity": "Nightmare",
     "PlacePrice": 44444,
     "Offset": 0.7,
@@ -2772,26 +2772,26 @@
       {
         "Price": 0,
         "Range": 20,
-        "Damage": 2000,
+        "Damage": 4000,
         "Cooldown": 5
       },
       {
         "Price": 55555,
         "Range": 25,
-        "Damage": 3000,
+        "Damage": 5000,
         "Cooldown": 4.5
       },
       {
         "Price": 66666,
         "Range": 30,
-        "Damage": 4000,
+        "Damage": 6000,
         "Cooldown": 4
       },
       {
         "Price": 77777,
         "Range": 35,
-        "Damage": 5000,
-        "Cooldown": 3.5
+        "Damage": 7000,
+        "Cooldown": 3
       }
     ]
   },
