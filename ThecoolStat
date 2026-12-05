@@ -1589,6 +1589,318 @@
       }
     ]
   },
+  "King-Titan": {
+    "Type": "AOE",
+    "Image": "rbxassetid://16620053009",
+    "Rarity": "Secret",
+    "PlacePrice": 20000,
+    "Max": 1,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 20,
+        "Damage": 8000,
+        "Cooldown": 2
+      },
+      {
+        "Price": 30000,
+        "Range": 25,
+        "Damage": 12000,
+        "Cooldown": 1.75
+      },
+      {
+        "Price": 40000,
+        "Range": 30,
+        "Damage": 16000,
+        "Cooldown": 1.5
+      },
+      {
+        "Price": 50000,
+        "Range": 35,
+        "Damage": 20000,
+        "Cooldown": 1.25
+      }
+    ]
+  },
+  "Queen Chica": {
+    "Type": "Pierce",
+    "Image": "rbxassetid://16620053009",
+    "Rarity": "Nightmare",
+    "PlacePrice": 70000,
+    "Max": 2,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 30,
+        "Damage": 99000,
+        "Cooldown": 3
+      },
+      {
+        "Price": 80000,
+        "Range": 35,
+        "Damage": 87000,
+        "Cooldown": 2
+      },
+      {
+        "Price": 90000,
+        "Range": 40,
+        "Damage": 79000,
+        "Cooldown": 1.5
+      },
+      {
+        "Price": 100000,
+        "Range": 45,
+        "Damage": 49000,
+        "Cooldown": 0.75
+      }
+    ]
+  },
+  "Candy Cone Freddy": {
+    "Type": "Single",
+    "Image": "rbxassetid://16620053009",
+    "Rarity": "Uncommon",
+    "PlacePrice": 500,
+    "Max": 4,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 10,
+        "Damage": 35,
+        "Cooldown": 1.01
+      },
+      {
+        "Price": 500,
+        "Range": 12,
+        "Damage": 40,
+        "Cooldown": 1
+      },
+      {
+        "Price": 750,
+        "Range": 14,
+        "Damage": 50,
+        "Cooldown": 1
+      },
+      {
+        "Price": 1250,
+        "Range": 15,
+        "Damage": 60,
+        "Cooldown": 0.75
+      }
+    ]
+  },
+  "Candy Cone Ice Freddy": {
+    "Type": "AOE",
+    "Image": "rbxassetid://16620053009",
+    "Rarity": "Nightmare",
+    "PlacePrice": 29000,
+    "Max": 3,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 24,
+        "Damage": 4600,
+        "Cooldown": 2
+      },
+      {
+        "Price": 36000,
+        "Range": 30,
+        "Damage": 11900,
+        "Cooldown": 1.75
+      },
+      {
+        "Price": 45600,
+        "Range": 36,
+        "Damage": 17800,
+        "Cooldown": 1.5
+      },
+      {
+        "Price": 59600,
+        "Range": 44,
+        "Damage": 29000,
+        "Cooldown": 1.25
+      }
+    ]
+  },
+  "Knight Foxy": {
+    "Type": "Single",
+    "Image": "rbxassetid://16620053009",
+    "Rarity": "Epic",
+    "PlacePrice": 7000,
+    "Max": 2,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 15,
+        "Damage": 800,
+        "Cooldown": 3
+      },
+      {
+        "Price": 11000,
+        "Range": 15,
+        "Damage": 1200,
+        "Cooldown": 2.5
+      },
+      {
+        "Price": 14900,
+        "Range": 15,
+        "Damage": 1700,
+        "Cooldown": 2
+      },
+      {
+        "Price": 19700,
+        "Range": 15,
+        "Damage": 2000,
+        "Cooldown": 1.5
+      }
+    ]
+  },
+  "Rook Scott": {
+    "Type": "Splash",
+    "Image": "rbxassetid://16620053009",
+    "Rarity": "Mythic",
+    "PlacePrice": 3000,
+    "Max": 1,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 25,
+        "Damage": 1000,
+        "Cooldown": 3
+      },
+      {
+        "Price": 4000,
+        "Range": 25,
+        "Damage": 1250,
+        "Cooldown": 2.5
+      },
+      {
+        "Price": 5000,
+        "Range": 25,
+        "Damage": 1500,
+        "Cooldown": 2
+      },
+      {
+        "Price": 6000,
+        "Range": 25,
+        "Damage": 1500,
+        "Cooldown": 1.5
+      }
+    ]
+  },
+  "Bishop Glitched Puppeteer": {
+    "Type": "Splash",
+    "Image": "rbxassetid://16620053009",
+    "Rarity": "Secret",
+    "PlacePrice": 44444,
+    "Max": 1,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 66,
+        "Damage": 50000,
+        "Cooldown": 9
+      },
+      {
+        "Price": 55555,
+        "Range": 77,
+        "Damage": 45000,
+        "Cooldown": 7.5
+      },
+      {
+        "Price": 66666,
+        "Range": 88,
+        "Damage": 40000,
+        "Cooldown": 6.5
+      },
+      {
+        "Price": 77777,
+        "Range": 30000,
+        "Damage": 99,
+        "Cooldown": 5.5
+      }
+    ]
+  },
+  "Pawn Endo": {
+    "Type": "Just Pawn",
+    "Image": "rbxassetid://16620053009",
+    "Rarity": "Rare",
+    "PlacePrice": 67,
+    "Max": 67,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 1,
+        "Damage": 0,
+        "Cooldown": 1.01
+      },
+      {
+        "Price": 500,
+        "Range": 1,
+        "Damage": 0,
+        "Cooldown": 1
+      },
+      {
+        "Price": 750,
+        "Range": 1,
+        "Damage": 0,
+        "Cooldown": 1
+      },
+      {
+        "Price": 1250,
+        "Range": 1,
+        "Damage": 0,
+        "Cooldown": 0.75
+      }
+    ]
+  },
   "Phantom Gold Freddy": {
     "Type": "Single",
     "Image": "rbxassetid://18363517791",
