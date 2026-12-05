@@ -1591,7 +1591,7 @@
   },
   "King-Titan": {
     "Type": "AOE",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://106187787691964",
     "Rarity": "Secret",
     "PlacePrice": 20000,
     "Max": 1,
@@ -1630,7 +1630,7 @@
   },
   "Queen Chica": {
     "Type": "Pierce",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://110432906953914",
     "Rarity": "Nightmare",
     "PlacePrice": 70000,
     "Max": 2,
@@ -1669,7 +1669,7 @@
   },
   "Candy Cone Freddy": {
     "Type": "Single",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://103439047367011",
     "Rarity": "Uncommon",
     "PlacePrice": 500,
     "Max": 4,
@@ -1708,7 +1708,7 @@
   },
   "Candy Cone Ice Freddy": {
     "Type": "AOE",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://136495062589012",
     "Rarity": "Nightmare",
     "PlacePrice": 29000,
     "Max": 3,
@@ -1747,7 +1747,7 @@
   },
   "Knight Foxy": {
     "Type": "Single",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://72630617232662",
     "Rarity": "Epic",
     "PlacePrice": 7000,
     "Max": 2,
@@ -1786,7 +1786,7 @@
   },
   "Rook Scott": {
     "Type": "Splash",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://120197745436410",
     "Rarity": "Mythic",
     "PlacePrice": 3000,
     "Max": 1,
@@ -1825,7 +1825,7 @@
   },
   "Bishop Glitched Puppeteer": {
     "Type": "Splash",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://104448661939451",
     "Rarity": "Secret",
     "PlacePrice": 44444,
     "Max": 1,
@@ -1864,7 +1864,7 @@
   },
   "Pawn Endo": {
     "Type": "Just Pawn",
-    "Image": "rbxassetid://16620053009",
+    "Image": "rbxassetid://84162370245608",
     "Rarity": "Rare",
     "PlacePrice": 67,
     "Max": 67,
