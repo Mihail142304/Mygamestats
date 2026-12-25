@@ -615,6 +615,84 @@
              }
          ]
      },
+    "Candy Cone Ice Freddy": {
+    "Type": "AOE",
+    "Image": "rbxassetid://136495062589012",
+    "Rarity": "Nightmare",
+    "PlacePrice": 29000,
+    "Max": 3,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 24,
+        "Damage": 600,
+        "Cooldown": 2
+      },
+      {
+        "Price": 36000,
+        "Range": 26,
+        "Damage": 700,
+        "Cooldown": 1.75
+      },
+      {
+        "Price": 45600,
+        "Range": 28,
+        "Damage": 800,
+        "Cooldown": 1.5
+      },
+      {
+        "Price": 59600,
+        "Range": 30,
+        "Damage": 900,
+        "Cooldown": 1.25
+      }
+    ]
+  },
+  "Candy Cone Freddy": {
+    "Type": "Single",
+    "Image": "rbxassetid://103439047367011",
+    "Rarity": "Uncommon",
+    "PlacePrice": 500,
+    "Max": 4,
+    "Offset": 0.3,
+    "hitboxOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Upgrades": [
+      {
+        "Price": 0,
+        "Range": 10,
+        "Damage": 35,
+        "Cooldown": 1.01
+      },
+      {
+        "Price": 500,
+        "Range": 12,
+        "Damage": 40,
+        "Cooldown": 1
+      },
+      {
+        "Price": 750,
+        "Range": 14,
+        "Damage": 50,
+        "Cooldown": 1
+      },
+      {
+        "Price": 1250,
+        "Range": 15,
+        "Damage": 60,
+        "Cooldown": 0.75
+      }
+    ]
+  },
      "Puppet": {
          "Type": "Pierce",
          "Image": "rbxassetid://17802016570",
